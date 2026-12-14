@@ -26,3 +26,5 @@ Catatan:
 Ini masih frontend prototype. Data contoh belum tersimpan permanen, belum ada autentikasi,
 database, API, atau backend. Setelah frontend berjalan, backend dapat disambungkan ke Laravel + MySQL.
 Angka nutrisi hanya data contoh untuk demonstrasi.
+
+NutriHealth sudah menggunakan CI/CD GitHub Actions.
