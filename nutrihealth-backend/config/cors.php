@@ -16,10 +16,8 @@ return [
         'register',
     ],
 
-    'allowed_methods' => ['*'],
-
     'allowed_origins' => [
-        'http://127.0.0.1:5500',
+    'http://185.205.222.61:8081',
     ],
 
     'allowed_origins_patterns' => [],

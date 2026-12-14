@@ -4,7 +4,7 @@
    Dashboard, Kalender, Food Diary, Login, dan Riwayat
 ================================================== */
 
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE = "";
 const API_URL = `${API_BASE}/api`;
 const $ = (id) => document.getElementById(id);
 
